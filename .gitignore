@@ -1,0 +1,31 @@
+# Dependencies
+node_modules/
+
+# Environment (keep the .env.example files)
+.env
+.env.*
+!.env.example
+
+# Runtime data
+storage-node/data/
+processing-worker/work/
+
+# Build output
+dist/
+dist-ssr/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/*
+!.vscode/extensions.json
+*.local
